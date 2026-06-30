@@ -1,0 +1,6 @@
+/pms-gw
+/pms-gw.exe
+/pms-gw-linux
+/pms-gw-shadow
+*.exe
+*.test
